@@ -4,5 +4,5 @@
 ![Front Seite](http://www.goingelectric.de/forum/resources/image/15871)
 
 ## Hardware
-Ladecontroller: OpenEVSE
+Ladecontroller: OpenEVSE<br>
 Lastmanagement: kein (geplant SmartEVSE + Sensorbox + Powerclamps, Elektriker vom Besitzer wollte Einbaumöglichkeiten der Wandler und ggf. vorhandenes Datenkabel checken) 

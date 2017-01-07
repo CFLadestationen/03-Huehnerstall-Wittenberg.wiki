@@ -5,4 +5,4 @@
 
 ## Hardware
 Ladecontroller: OpenEVSE
-Lastmanagement: kein
+Lastmanagement: kein (geplant SmartEVSE + Sensorbox + Powerclamps, Elektriker vom Besitzer wollte Einbaumöglichkeiten der Wandler und ggf. vorhandenes Datenkabel checken) 

@@ -5,3 +5,4 @@
 
 ## Hardware
 Ladecontroller: OpenEVSE
+Lastmanagement: kein
